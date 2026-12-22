@@ -6,7 +6,7 @@ on:
 
 jobs:
   compile:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     if: github.actor == 'dependabot[bot]'
     container:
       image: python:3.15-alpine
